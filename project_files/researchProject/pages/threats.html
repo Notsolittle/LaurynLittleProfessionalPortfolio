@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threats | Smart Home Security</title>
+    <meta name="description" content="How safe is your smart home? Learn how smart devices get hacked, real cases, and how to protect your home.">
+    <link rel="stylesheet" href="../styles/threats.css">
+</head>
+<body>
+
+<!-- ======== HEADER + NAV ======== -->
+    <header class="site-header">
+        <a href="../index.html" class="logo">Smart Home Security</a>
+        <nav aria-label="Main">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="iot.html">IOT</a></li>
+            <li><a href="threats.html" class="active" aria-current="page">Threats</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="defend.html">Defend</a></li>
+            <li><a href="future.html">Future</a></li>
+            <li><a href="sources.html">Sources</a></li>
+        </ul>
+        </nav>
+    </header>
+
+<!-- ======== PAGE HERO ======== -->
+    <section class="page-hero" aria-labelledby="page-title">
+        <p class="eyebrow">Smart Home &ne; Secure Home</p>
+        <h1 id="page-title">How Smart Homes Get Hacked</h1>
+        <p class="lead">Hackers don't need to pick your lock. They just need one weak device.</p>
+    </section>
+
+    <main>
+
+<!-- ======== ONE DEVICE, WHOLE HOUSE ======== -->
+        <section aria-labelledby="one-device">
+            <h2 id="one-device" class="heading-blue">One Device, Whole House</h2>
+            <div class="split">
+                <ul class="text bullets big-bullets">
+                    <li>Smart devices connect to the same home network as your phone and laptop.</li>
+                    <li>If a hacker breaks into one device, they can move to the other devices on that network (OTW, 2026).</li>
+                    <li>The weak spots aren't only in the device itself. Exposed cloud connections and "phone home" features can leak data too (OTW, 2026).</li>
+                </ul>
+                <figure>
+                    <img src="../images/homeBreach.png" alt="Infographic of a house where a hacked washing machine spreads attacks to a lamp, TV, refrigerator, and thermostat, with threats and countermeasures for each" width="1600" height="950">
+                    <figcaption>Image: Adapted from Rambus (n.d.)</figcaption>
+                </figure>
+            </div>
+        </section>
+
+<!-- ======== COMMON WEAK SPOTS ======== -->
+        <section aria-labelledby="weak-spots">
+            <h2 id="weak-spots" class="heading-box">Common Weak Spots</h2>
+            <ul class="card-grid">
+                <li>
+                    <article class="card">
+                        <h3>WEAK PASSWORDS</h3>
+                        <ul>
+                        <li>Many devices ship with weak, default, or hardcoded passwords.</li>
+                        <li>Hackers can guess them or find them online (OTW, 2026).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>OLD FIRMWARE</h3>
+                        <ul>
+                        <li>Lots of devices run old software with known holes.</li>
+                        <li>Many rarely or never get security updates (OTW, 2026).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>OPEN PORTS</h3>
+                        <ul>
+                        <li>Devices often leave services like Telnet open to the internet.</li>
+                        <li>That's how many devices in the Mirai botnet got infected (Costa et al., 2019).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>POOR ENCRYPTION</h3>
+                        <ul>
+                        <li>Some devices send audio, video, and sensor data without proper encryption.</li>
+                        <li>That lets attackers listen in (OTW, 2026).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>NETWORK ATTACKS</h3>
+                        <ul>
+                        <li>Common attacks include eavesdropping, replay attacks, spoofing, and man-in-the-middle attacks (Abdullah et al., 2019).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>WEAK ACCESS CONTROLS</h3>
+                        <ul>
+                        <li>No two-factor authentication and weak pairing let attackers take over devices (OTW, 2026).</li>
+                        </ul>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+<!-- ======== SURPRISING WAYS IN ======== -->
+        <section aria-labelledby="ways-in">
+            <h2 id="ways-in" class="heading-blue">Surprising Ways In</h2>
+            <ul class="bullets ways">
+                <li><span class="label">A $14 laser pointer:</span> Hackers have used one to disable smart locks from as far as 360 feet away (Center for Infrastructure Assurance and Security [CIAS], n.d.).</li>
+                <li><span class="label">Smart light bulbs:</span> Researchers at the University of Texas at San Antonio found that infrared-enabled bulbs can be used to steal data or trick other devices on the network (CIAS, n.d.).</li>
+                <li><span class="label">Smart TVs:</span> Hackers can exploit TV flaws to change settings or use the built-in digital assistant to reach thermostats, cameras, and shopping accounts (CIAS, n.d.).</li>
+            </ul>
+        </section>
+
+<!-- ======== RESEARCH SPOTLIGHT ======== -->
+        <aside class="spotlight" aria-labelledby="spotlight-title">
+            <h2 id="spotlight-title">Research Spotlight</h2>
+            <ul class="bullets">
+                <li>Researchers tested real smart home devices using free, open source tools.</li>
+                <li>One device had its default admin login saved in plain text inside its firmware.</li>
+                <li>They then found more than 14,000 copies of that device exposed on the internet (Costa et al., 2019).</li>
+            </ul>
+            <a href="breaches.html" class="button">See Real Breaches</a>
+        </aside>
+
+    </main>
+
+<!-- ======== FOOTER ======== -->
+    <footer class="site-footer">
+        <p>ISTE-140 Web &amp; Mobile I - Lauryn B. Little <span class="divider" aria-hidden="true">|</span> The Little Chronicles &copy; 2026</p>
+        <p class="credit">Full image credits are on the <a href="sources.html">Sources</a> page.</p>
+        <a href="../../../index.html" class="back-button">Back to Portfolio</a>
+        <a href="print.html" class="print-button">Print Site</a>
+    </footer>
+
+</body>
+</html>

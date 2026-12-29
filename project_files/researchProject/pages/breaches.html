@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaches | Smart Home Security</title>
+    <meta name="description" content="How safe is your smart home? Learn how smart devices get hacked, real cases, and how to protect your home.">
+    <link rel="stylesheet" href="../styles/breaches.css">
+</head>
+<body>
+
+<!-- ======== HEADER + NAV ======== -->
+    <header class="site-header">
+        <a href="../index.html" class="logo">Smart Home Security</a>
+        <nav aria-label="Main">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="iot.html">IOT</a></li>
+            <li><a href="threats.html">Threats</a></li>
+            <li><a href="breaches.html" class="active" aria-current="page">Breaches</a></li>
+            <li><a href="defend.html">Defend</a></li>
+            <li><a href="future.html">Future</a></li>
+            <li><a href="sources.html">Sources</a></li>
+        </ul>
+        </nav>
+    </header>
+
+<!-- ======== PAGE HERO ======== -->
+    <section class="page-hero" aria-labelledby="page-title">
+        <p class="eyebrow">Smart Home &ne; Secure Home</p>
+        <h1 id="page-title">Real Cases</h1>
+        <p class="lead">These aren't "what ifs." Smart home hacks have already happened to real people.</p>
+    </section>
+
+    <main>
+
+<!-- ======== CASE TIMELINE ======== -->
+        <section aria-labelledby="headlines">
+            <h2 id="headlines" class="heading-box">Cases That Made Headlines</h2>
+            <ol class="timeline">
+                <li class="case">
+                    <span class="case-year">2014</span>
+                    <article class="card">
+                        <h3>HOME CAMERAS STREAMED ONLINE</h3>
+                        <ul>
+                            <li>Over 73,000 home security cameras were found streaming their footage on the web (<cite>Security Vulnerabilities of Smart Homes</cite>, 2026).</li>
+                            <li>Footage from 17 homes in England was hacked and live-streamed on a Russian website (Buil-Gil et al., 2023).</li>
+                        </ul>
+                        <p class="lesson"><strong>Lesson:</strong> Default passwords leave cameras wide open.</p>
+                    </article>
+                </li>
+                <li class="case">
+                    <span class="case-year">2016</span>
+                    <article class="card">
+                        <h3>THE MIRAI BOTNET</h3>
+                        <ul>
+                            <li>Mirai malware took over more than 600,000 devices, mostly IP cameras (Costa et al., 2019).</li>
+                            <li>Many were infected because Telnet was open to the internet with default passwords (Costa et al., 2019).</li>
+                            <li>The hacked devices were used in one of the biggest DDoS attacks ever recorded (Costa et al., 2019).</li>
+                            <li>The hackers later published Mirai's code, so other attackers could copy it (<cite>Security Vulnerabilities of Smart Homes</cite>, 2026).</li>
+                        </ul>
+                        <p class="lesson"><strong>Lesson:</strong> Your device can be used to attack someone else without you knowing.</p>
+                    </article>
+                </li>
+                <li class="case">
+                    <span class="case-year">2025</span>
+                    <article class="card">
+                        <h3>BADBOX 2.0</h3>
+                        <ul>
+                            <li>The FBI warned that millions of devices like TV streaming boxes, projectors, and digital picture frames were part of the BADBOX 2.0 botnet (Federal Bureau of Investigation [FBI], 2025).</li>
+                            <li>Some came with malware already installed before people even bought them (FBI, 2025).</li>
+                            <li>Others got infected by apps from unofficial app stores during setup (FBI, 2025).</li>
+                            <li>Criminals then sold access to people's home networks (FBI, 2025).</li>
+                        </ul>
+                        <p class="lesson"><strong>Lesson:</strong> Cheap, no-name devices can come hacked right out of the box.</p>
+                    </article>
+                </li>
+            </ol>
+        </section>
+
+<!-- ======== HACKED BABY MONITORS ======== -->
+        <section aria-labelledby="baby-monitors">
+            <h2 id="baby-monitors" class="heading-blue">Hacked Baby Monitors</h2>
+            <div class="split">
+                <ul class="text bullets big-bullets">
+                    <li>Camera and baby monitor feeds from 700 households were hacked and posted online in a U.S. court case (Buil-Gil et al., 2023).</li>
+                    <li>In another case, hackers took control of a baby monitor to spy on a family and even talk to the child (Paparis et al., 2025).</li>
+                    <li>Many of these hacks were linked back to reused passwords (Haney, 2025).</li>
+                </ul>
+                <figure class="framed">
+                    <img src="../images/babyMonitor.png" alt="A baby monitor next to folded blue blankets and a pacifier on a wooden shelf" width="1080" height="1200">
+                    <figcaption>Image: Magnific (n.d.-a)</figcaption>
+                </figure>
+            </div>
+        </section>
+
+<!-- ======== MORE CASES ======== -->
+        <section aria-labelledby="personal">
+            <h2 id="personal" class="heading-blue">More Ways It Gets Personal</h2>
+            <ul class="card-grid">
+                <li>
+                    <article class="card">
+                        <h3>HEAT SHUT OFF</h3>
+                        <ul>
+                        <li>A DDoS attack disabled the smart heating in two apartment buildings in Finland, leaving residents in the cold (Paparis et al., 2025).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>PRIVATE TALKS SHARED</h3>
+                        <ul>
+                        <li>A woman in Portland found out her Amazon Echo had sent recordings of private conversations to one of her husband's employees (<cite>Security Vulnerabilities of Smart Homes</cite>, 2026).</li>
+                        </ul>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h3>STALKING</h3>
+                        <ul>
+                        <li>Police reports show abusers using smart devices like Alexa to control an ex-partner's activities (Buil-Gil et al., 2023).</li>
+                        </ul>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+<!-- ======== WHAT THE RESEARCH SAYS ======== -->
+        <aside class="spotlight" aria-labelledby="research-title">
+            <h2 id="research-title">What the Research Says</h2>
+            <p>Researchers reviewed 63 studies on smart home harms. Of the studies that named a type of harm (Buil-Gil et al., 2023):</p>
+            <ul class="bar-list">
+                <li>
+                    <span class="bar-label">Privacy intrusion</span>
+                    <span class="bar"><span class="bar-fill" style="width: 72.1%;"></span></span>
+                    <span class="bar-value">72.1%</span>
+                </li>
+                <li>
+                    <span class="bar-label">Hacking</span>
+                    <span class="bar"><span class="bar-fill" style="width: 67.4%;"></span></span>
+                    <span class="bar-value">67.4%</span>
+                </li>
+                <li>
+                    <span class="bar-label">Malware</span>
+                    <span class="bar"><span class="bar-fill" style="width: 51.2%;"></span></span>
+                    <span class="bar-value">51.2%</span>
+                </li>
+                <li>
+                    <span class="bar-label">DoS / DDoS</span>
+                    <span class="bar"><span class="bar-fill" style="width: 48.8%;"></span></span>
+                    <span class="bar-value">48.8%</span>
+                </li>
+                <li>
+                    <span class="bar-label">Stalking</span>
+                    <span class="bar"><span class="bar-fill" style="width: 7.0%;"></span></span>
+                    <span class="bar-value">7.0%</span>
+                </li>
+            </ul>
+            <p>Most studies found more than one type of harm, so the numbers add up to more than 100 percent.</p>
+            <a href="defend.html" class="button">Learn How to Defend</a>
+        </aside>
+
+    </main>
+
+<!-- ======== FOOTER ======== -->
+    <footer class="site-footer">
+        <p>ISTE-140 Web &amp; Mobile I - Lauryn B. Little <span class="divider" aria-hidden="true">|</span> The Little Chronicles &copy; 2026</p>
+        <p class="credit">Full image credits are on the <a href="sources.html">Sources</a> page.</p>
+        <a href="../../../index.html" class="back-button">Back to Portfolio</a>
+        <a href="print.html" class="print-button">Print Site</a>
+    </footer>
+
+</body>
+</html>

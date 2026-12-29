@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+    <title>Lauryn Little Homepage</title>
+</head>
+
+<body>
+    <header id="home">
+        <h1>Lauryn B. Little</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#hobbies">Hobbies &amp; Interests</a></li>
+                <li><a href="#travel">Travel</a></li>
+                <li><a href="#theatre">Theatre</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Introduction: framed photo on the left, text on the right -->
+        <section class="row intro">
+            <img class="framed tilt-left" src="images/me.png" alt="Lauryn Little sitting in Washington Square Park at night, in a gold picture frame">
+            <div class="text">
+                <h2>Introduction</h2>
+                <div class="ticket">
+                    <p>Hey Y'all! I'm Lauryn, I'm a fourth year Cybersecurity major and I'm currently located in Rochester, NY.
+                        My main interests are cybersecurity, database engineering, and web development. I have experience with multiple programming
+                        languages such as Python, Java, C, SQL, and JavaScript, and I've been picking up React and Flask along the way too. I work as a
+                        Before &amp; After School Program Assistant at the YMCA of Greater Rochester, where I also coordinate the Leaders-in-Training
+                        program for teenagers. When I'm not doing any of that, I'm either planning my next trip or counting down the days until my
+                        next Broadway show. Between classes, work, travel, and theater, I'm pretty much always building something new
+                        or looking forward to something exciting.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About: text on the left, framed grad photo on the right -->
+        <section class="row about" id="about">
+            <div class="text">
+                <h2>About Me</h2>
+                <div class="ticket">
+                    <p>I'm a born and raised Texan. I grew up in the same town my whole life and honestly never pictured myself living anywhere else,
+                        let alone somewhere that gets actual real winters. I've lived up in Rochester since 2023, when I started at RIT, and the move
+                        was a bigger adjustment than I expected. The snow was the obvious culprit, but small things caught me off guard
+                        too, like how early it gets dark in the fall or how different the food scene is compared to Texas barbecue. That said,
+                        Rochester has grown on me. I still go home to visit family and get my fix of real Tex-Mex whenever I can, but I've built a
+                        pretty solid life here between school, work, and friends. Every trip back home reminds me how much Rochester has started to
+                        feel like a second hometown, even if I'll always be a Texan at heart.</p>
+                </div>
+            </div>
+            <img class="framed tilt-right" src="images/hs_grad.png" alt="Lauryn Little at her 2023 high school graduation in Texas, in a gold picture frame">
+        </section>
+
+        <!-- Hobbies + Travel: two text boxes on the left, travel slideshow on the right -->
+        <div class="hobbies-travel" id="hobbies">
+            <h2 class="hobbies-title">Hobbies and Interests</h2>
+
+            <div class="ticket hobbies-box">
+                <p>Traveling is probably my favorite, I like planning trips down to the little details and I'm always looking for the next
+                    place to visit. Cooking is a close second, there's something relaxing about following a recipe (or ignoring it entirely
+                    and improvising) after a long day. I'm also a pretty consistent reader, mostly fiction, and I use it as a way to unplug
+                    in the evenings. Shopping and fashion round out the list, since I enjoy putting outfits together and treating it as its
+                    own small creative outlet.</p>
+            </div>
+
+            <section class="travel-text" id="travel">
+                <h2>I Love to Travel</h2>
+                <div class="ticket">
+                    <p>Traveling is one of my favorite things in the entire world. Give me a passport and a loose itinerary and I'm happy. I studied abroad
+                        in Croatia through RIT, which is still one of the best decisions I've made in college, and I've also gotten to explore Paris,
+                        Quebec City, Dubai, and Turks and Caicos. Every trip teaches me something different, whether that's a new food I didn't expect
+                        to love or just how differently other places do everyday life compared to Texas or New York. I keep a running list of places
+                        I want to visit next, and honestly it grows faster than I can check things off of it.</p>
+                </div>
+            </section>
+
+            <div class="slideshow travel-slides">
+                <div class="slide-frame">
+                    <img id="travel-slide" src="images/canada.png" alt="Collage from Quebec City, including a lit up Canada sign, the Chateau Frontenac, a historic building, and posing on the big Quebec letters">
+                </div>
+                <button id="travel-next" type="button">Next Image</button>
+            </div>
+        </div>
+
+        <!-- Broadway: slideshow on the left, text on the right -->
+        <section class="row broadway" id="theatre">
+            <div class="slideshow">
+                <div class="slide-frame">
+                    <img id="broadway-slide" src="images/bw_1.png" alt="Playbill for & Juliet at the Stephen Sondheim Theatre, with the lit up Juliet sign on stage">
+                </div>
+                <button id="broadway-next" type="button">Next Image</button>
+            </div>
+            <div class="text">
+                <h2>Broadway and Theatre</h2>
+                <div class="ticket">
+                    <p>I love theater, and Broadway specifically has a pretty permanent spot in my heart. There's nothing quite like sitting in a dark
+                        theater and watching a live show come together right in front of you. My favorite show of all time is The Book of Mormon,
+                        and I've seen it on Broadway at least five times at this point, I genuinely never get tired of it. Whenever I'm in New York, checking the
+                        Playbill lineup is basically the first thing I do.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fun Fact: wide box with a row of framed photos underneath -->
+        <section class="fun-fact">
+            <h2>Fun Fact</h2>
+            <div class="ticket">
+                <p>Here's a fun fact about me: I lived in Dubai with my mom for a month. My mom has actually moved to two separate countries on her own,
+                    Dubai and Turks and Caicos, so between visiting her and just tagging along on her adventures, I've gotten to see a lot more of the
+                    world than most people my age.</p>
+            </div>
+            <div class="gallery">
+                <img class="framed tilt-left" src="images/turks_framed.png" alt="Sitting by the Noah's Ark sign in Turks and Caicos, in a gold picture frame">
+                <img class="framed" src="images/dubai_1.png" alt="Sitting with my mom on the sand dunes in the Dubai desert, in a gold picture frame">
+                <img class="framed tilt-right" src="images/dabai_2.png" alt="Riding a camel with my mom in the Dubai desert, in a gold picture frame">
+            </div>
+        </section>
+
+        <!-- Author Information -->
+        <section class="author" id="contact">
+            <h2>Author Information</h2>
+            <div class="ticket">
+                <p>Lauryn B. Little<br>
+                    Cybersecurity Major, Environmental Studies &amp; Web Development Minor<br>
+                    Rochester Institute of Technology (RIT)<br>
+                    Email: <a href="mailto:lbl1781@rit.edu">lbl1781@rit.edu</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>ISTE-645 Foundations of Web Technologies I | Lauryn B. Little &copy; 2026</p>
+        <a href="../../index.html" class="home-button">Back to Portfolio</a>
+    </footer>
+</body>
+</html>
