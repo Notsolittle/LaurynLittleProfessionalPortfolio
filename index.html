@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lauryn Little | Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of Lauryn Little, a Cybersecurity student at RIT who builds security tools and web pages that regular people can understand and use.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main">
+      <a class="site-name" href="#top">Lauryn Little</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Résumé</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="kicker">Cybersecurity student at RIT</p>
+        <h1 id="hero-title">Hey Ya'll, I'm Lauryn Little.</h1>
+        <p class="lead">I like building security tools and web pages that regular people can actually understand and use.</p>
+        <p class="button-row">
+          <a class="button" href="#work">View my work</a>
+          <a class="button button-outline" href="files/LaurynLittleResume2026.pdf">Download résumé (PDF)</a>
+        </p>
+      </div>
+      <div class="hero-side">
+        <img class="hero-photo" src="images/lauryn.png" alt="Lauryn Little smiling, wearing a black turtleneck" width="480" height="480">
+        <p class="hero-honors">Dean’s List: Spring 2024, Fall 2025, Spring 2026</p>
+        <p class="hero-location">Rochester, NY</p>
+      </div>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <p class="kicker">About</p>
+      <h2 id="about-title">Making security make sense</h2>
+      <div class="prose">
+        <p>Hey y'all! I'm Lauryn, a fourth-year Cybersecurity major at RIT with minors in Environmental Studies and Web Development. I'm a born and raised Texan from Dallas, and I moved to Rochester in 2023 to start school.</p>
+        <p>What I love most about security is making it make sense for regular people. A lot of security advice is honestly confusing, so people either ignore it or follow the rules without knowing why. I like building things that actually explain the why, look good, and work for everybody. I'm mostly into software engineering, cybersecurity research, and database engineering.</p>
+        <p>Outside of class, I've worked at the YMCA of Greater Rochester since 2023 as a Before & After School Program Assistant. Working with kids and teens every day has taught me a lot about being patient and explaining things in a way that clicks, and I try to bring that same mindset into everything I build.</p>
+      </div>
+    </section>
+
+    <section class="section" id="resume" aria-labelledby="resume-title">
+      <p class="kicker">Résumé</p>
+      <h2 id="resume-title">Education, skills, and experience</h2>
+      <div class="resume-grid">
+        <div class="resume-col">
+          <h3>Education</h3>
+          <p><strong class="job-title">B.S. in Cybersecurity</strong>, Rochester Institute of Technology, expected May 2027<br>
+          Dean's List Spring 2024, Fall 2025, and Spring 2026</p>
+
+          <h3>Relevant coursework</h3>
+          <ul class="tags coursework">
+            <li>Network Security</li><li>Secure System Design</li><li>Databases and SQL</li><li>Web Development</li><li>Systems Administration</li><li>Programming in Python, Java, C, and Assembly</li>
+          </ul>
+
+          <h3>Experience</h3>
+          <dl class="jobs">
+            <dt class="job-title">Before &amp; After School Program Assistant, YMCA of Greater Rochester</dt>
+            <dd>Aug 2023 to present. Lead lesson activities and homework help, give social-emotional support, and coordinate the Leaders-in-Training (LIT) program for teens.</dd>
+            <dt class="job-title">Day Camp Counselor, YMCA of Greater Rochester</dt>
+            <dd>Jun 2023 to Aug 2024. Created an inclusive environment for campers, kept in touch with caregivers, and handled behavior management.</dd>
+          </dl>
+        </div>
+        <div class="resume-col">
+          <h3>Skills</h3>
+          <dl class="skills">
+            <dt>Languages</dt>
+            <dd>Python, Java, C, Assembly, JavaScript, SQL, HTML/CSS</dd>
+            <dt>Web and back end</dt>
+            <dd>Flask, React, PostgreSQL, MySQL</dd>
+            <dt>Systems</dt>
+            <dd>Linux (Rocky, Kali, Ubuntu), Windows, pfSense</dd>
+            <dt>Tools</dt>
+            <dd>Git, Wireshark, Ghidra, PE-bear, PuTTY, Docker (intro)</dd>
+          </dl>
+        </div>
+      </div>
+      <p><a class="button" href="files/LaurynLittleResume2026.pdf">Download full résumé (PDF)</a></p>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <p class="kicker">Work</p>
+      <h2 id="work-title">Selected projects</h2>
+      <div class="cards">
+        <!-- ===================== THE LITTLE CHRONICLES ===================== -->
+        <article class="card">
+          <div class="card-image"><img src="images/chronicles-front.png" alt="Front page of The Little Chronicles with its masthead and three columns" width="1200" height="845"></div>
+          <div class="card-body">
+            <h3><a href="projects/little-chronicles.html">The Little Chronicles</a></h3>
+            <p>A newspaper-themed personal homepage I designed and coded from scratch for ISTE 140.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>Flexbox</li><li>Web fonts</li>
+            </ul>
+          </div>
+        </article>
+        <!-- ===================== PASSWORD STRENGTH CHECKER ===================== -->
+        <article class="card">
+          <div class="card-image"><img src="images/pw-step2.png" alt="Password checker rating Summer2024 as Very Weak" width="680" height="973"></div>
+          <div class="card-body">
+            <h3><a href="projects/password-checker.html">Password Strength Checker</a></h3>
+            <p>A strength checker that tells you why your password is weak instead of just saying "add a symbol." Try it live on the project page.</p>
+            <ul class="tags">
+              <li>JavaScript</li><li>Web Crypto API</li><li>ARIA</li>
+            </ul>
+          </div>
+        </article>
+        <!-- ===================== SMART HOME SECURITY ===================== -->
+        <article class="card">
+          <div class="card-image"><img src="images/smarthome-home.jpg" alt="Smart Home Security home page asking How Safe Is Your Smart Home" width="1200" height="681"></div>
+          <div class="card-body">
+            <h3><a href="projects/smart-home-security.html">Smart Home Security</a></h3>
+            <p>A seven-page research site on how smart homes get hacked and how to protect yours.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>Research</li><li>APA</li>
+            </ul>
+          </div>
+        </article>
+        <!-- ===================== ISTE 645 PERSONAL HOMEPAGE ===================== -->
+        <article class="card">
+          <div class="card-image"><img src="images/iste645-home.jpg" alt="My ISTE 645 homepage with photos in gold picture frames" width="784" height="914"></div>
+          <div class="card-body">
+            <h3><a href="projects/iste645-homepage.html">ISTE 645 Personal Homepage</a></h3>
+            <p>A four-page personal site with gold picture frames, image slideshows, and a contact form.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Forms</li>
+            </ul>
+          </div>
+        </article>
+        <!-- ===================== FRT ON TRIAL ===================== -->
+        <article class="card">
+          <div class="card-image"><img src="images/frt-home.jpg" alt="FRT on Trial home page with a two-tone title about police use of facial recognition" width="632" height="1338"></div>
+          <div class="card-body">
+            <h3><a href="projects/frt-on-trial.html">FRT on Trial</a></h3>
+            <p>My research paper on police use of facial recognition, turned into a five-page website with a survey.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Forms</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Let's talk</h2>
+      <p>The best way to reach me is email. You can also find me on LinkedIn and GitHub.</p>
+      <ul class="contact-list">
+        <li class="contact-pill"><a href="mailto:Rynlittle1213@gmail.com">Rynlittle1213@gmail.com</a></li>
+        <li class="contact-pill"><a href="https://www.linkedin.com/in/laurynlittle">LinkedIn</a></li>
+        <li class="contact-pill"><a href="https://github.com/notsolittle">GitHub</a></li>
+        <li class="contact-pill"><a href="files/LaurynLittleResume2026.pdf">Download résumé (PDF)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Lauryn B. Little Professional Portfolio</p>
+    <p class="contact-pill"><a href="#top">Back to top</a></p>
+  </footer>
+</body>
+</html>
