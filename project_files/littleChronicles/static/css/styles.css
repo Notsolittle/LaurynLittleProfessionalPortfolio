@@ -1,0 +1,330 @@
+/* ============== Fonts ============== */
+@font-face {
+    font-family: "The Seasons";
+    src: url("../fonts/theseasons-regular.otf");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "The Seasons";
+    src: url("../fonts/theseasons-bold.otf");
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: "Chomsky";
+    src: url("../fonts/chomsky.otf") format("opentype");
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fonts/lora-regular.ttf");
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fonts/lora-bold.ttf");
+    font-weight: bold;
+}
+
+
+/* ============== BODY ============== */
+
+body {
+    margin: 0;
+    background-color: #f5f5f3;
+    color: #1c1c1c;
+    font-family: "Lora", serif;
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+/* ============== IMAGES ============== */
+
+img {
+    max-width: 100%;
+    display: block; /* Ensure images don't exceed their container's width */
+}
+
+/* ============== LINKS ============== */
+
+a {
+    color: #1c1c1c;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ============== HEADINGS ============== */
+
+p {
+    text-align: justify; /* Align text to both left and right edges */
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 32px;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    color: #000000;
+    margin: 0 0 10px 0;
+}
+
+h3{
+    font-size: 28px;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+    color: #000000;
+    margin: 0 0 10px 0;
+}
+
+.blackletter {
+    font-family: "Chomsky";
+    font-weight: normal;
+}
+
+
+/* ============== HEADER ============== */
+header {
+    padding: 5px 5px 20px 5px;
+}
+
+.top-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 45px;
+    font-size: 22px;
+    border-bottom: 4px solid #000000;
+}
+
+.top-line a {
+    margin: 0;
+}
+
+h1 {
+    font-family: "The Seasons", serif;
+    font-size: 100px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #2a2a2a;
+    line-height: 1;
+    margin: 5px 0 0 0;
+    padding-top: 10px;
+    border-top: 3px solid #000000;
+}
+
+.subtitle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subtitle p {
+    font-size: 70px;
+    line-height: 1;
+    margin: 0 45px;
+}
+
+.double-line {
+    width: 360px;
+    height: 7px;
+    border-top: 6px solid #000000;
+    border-bottom: 4px solid #000000;
+}
+
+/* ============== NAV ============== */
+nav {
+    background-color: #000000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 18px;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ============== MAIN ============== */
+main {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 25px 30px 0 30px;
+}
+
+.front-page {
+    display: flex;
+}
+
+.left-side {
+    width: 63%;
+    padding-right: 25px;
+}
+
+.hometown {
+    width: 37%;
+    padding-left: 25px;
+    border-left: 2px solid #000000;
+}
+.top-row {
+    display: flex;
+}
+
+/* ============== PROFILE ============== */
+
+.profile {
+    width: 47%;
+    margin-right: 25px;
+}
+
+.profile-name {
+    font-family: "The Seasons", serif;
+    font-weight: normal;
+    font-size: 40px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #2a2a2a;
+    margin: 5px 0 0 0;
+}
+
+.profile-title {
+    font-size: 38px;
+    text-align: center;
+    margin: 0;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #000000;
+    font-family: "Chomsky";
+}
+/* ============== WHO IS SHE? ============== */
+.who {
+    width: 53%;
+    
+}
+
+/* ============== HOBBIES ============== */
+.hobbies {
+    margin-top: 25px;
+}
+
+.hobbies h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.hobbies-row {
+    display: flex;
+}
+
+.hobbies-col {
+    width: 50%;
+}
+
+.hobbies-col:first-child {
+    margin-right: 25px;
+}
+
+.hobbies-col img {
+    margin-bottom: 25px;
+}
+
+/* ============== HOMETOWN ============== */
+.hometown img {
+    margin-bottom: 12px;
+}
+
+/* ==============  ASSIGNMENTS & CONTACT ============== */
+.bottom {
+    display: flex;
+    border-top: 3px solid #000000;
+    margin-top: 15px;
+    padding: 25px 0 35px 0;
+}
+
+.bottom h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.bottom ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.bottom li {
+    margin-bottom: 10px;
+}
+
+.assignments {
+    width: 66%;
+}
+
+.assignment-lists{
+    display: flex;
+}
+
+.list-box {
+    width: 50%;
+    margin-right: 30px;
+    font-size: 24px;
+}
+
+.pill {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    font-size: 26px;
+    letter-spacing: 2px;
+    border-radius: 18px;
+    padding: 8px;
+    margin: 0 0 20px 0;
+}
+
+.contact {
+    width: 34%;
+    padding-left: 30px;
+    border-left: 2px solid #000000;
+    font-size: 30px;
+}
+
+.contact h2 {
+    letter-spacing: 7px;
+}
+
+/* ============== FOOTER ============== */
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer p {
+    margin: 0;
+    text-align: center;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.home-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    color: black;
+    border-radius: 10px;
+    text-decoration: none;
+}

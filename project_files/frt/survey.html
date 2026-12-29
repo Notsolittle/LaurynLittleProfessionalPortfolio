@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey | The Case Against Unregulated Police Use of FRT</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo">FRT <span>on Trial</span></a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="problem.html">The Problem</a></li>
+                <li><a href="argument.html">The Argument</a></li>
+                <li><a href="sources.html">Sources</a></li>
+                <li><a href="survey.html" class="active" aria-current="page">Survey</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-header">
+        <h1><span class="title">Your Turn</span><br>Share Your Opinion</h1>
+    </div>
+
+    <main id="main">
+        <p>Now that you've read the paper, I want to know what you think about police using facial recognition. This takes about two minutes.</p>
+
+        <div class="form-wrap">
+            <form action="#" method="post">
+
+                <!-- Row 1: two fields side by side -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <!-- Row 2: two fields side by side -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="familiar">Before reading this, how much did you know about FRT?</label>
+                        <select id="familiar" name="familiar">
+                            <option value="">Choose one</option>
+                            <option value="nothing">Nothing at all</option>
+                            <option value="little">A little</option>
+                            <option value="some">A fair amount</option>
+                            <option value="lot">A lot</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="trust">How much do you trust police use of FRT? (1 to 10)</label>
+                        <input type="number" id="trust" name="trust" min="1" max="10">
+                        <span class="hint">1 means no trust, 10 means full trust</span>
+                    </div>
+                </div>
+
+                <!-- Row 3: radio buttons grouped together -->
+                <fieldset>
+                    <legend>What should happen with police use of FRT?</legend>
+                    <div class="choice-row">
+                        <label><input type="radio" name="policy" value="ban"> Ban it completely</label>
+                        <label><input type="radio" name="policy" value="regulate"> Allow it with strict rules</label>
+                        <label><input type="radio" name="policy" value="unrestricted"> Keep it how it is</label>
+                        <label><input type="radio" name="policy" value="unsure"> Not sure</label>
+                    </div>
+                </fieldset>
+
+                <!-- Row 4: checkboxes grouped together -->
+                <fieldset>
+                    <legend>Which rules would you support? (check all that apply)</legend>
+                    <div class="choice-row">
+                        <label><input type="checkbox" name="rules" value="audits"> Independent bias audits</label>
+                        <label><input type="checkbox" name="rules" value="accuracy"> Accuracy standards across races</label>
+                        <label><input type="checkbox" name="rules" value="confirm"> Required human confirmation before arrest</label>
+                        <label><input type="checkbox" name="rules" value="warrant"> Warrant required to use it</label>
+                    </div>
+                </fieldset>
+
+                <!-- Row 5: full width comment box -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="comments">Did anything in the paper change your mind? Tell me about it.</label>
+                        <textarea id="comments" name="comments" rows="5"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn">Submit Survey</button>
+                    <button type="reset" class="btn secondary">Clear Form</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>ISTE-645 Foundations of Web Technologies I | Lauryn B. Little &copy; 2026</p>
+        <a href="../../index.html" class="home-button">Back to Portfolio</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

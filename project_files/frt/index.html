@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | The Case Against Unregulated Police Use of FRT</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo">FRT <span>on Trial</span></a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="problem.html">The Problem</a></li>
+                <li><a href="argument.html">The Argument</a></li>
+                <li><a href="sources.html">Sources</a></li>
+                <li><a href="survey.html">Survey</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Top left of the Z: the title is the first thing people see -->
+    <div class="page-header">
+        <h1>
+            <span class="title">The Case<br>Against Unregulated</span><br>
+            Police Use of Facial<br>Recognition Technology
+        </h1>
+        <p class="hero-text">A research paper on how facial recognition software misidentifies people of color, and why police use of it needs real rules.</p>
+    </div>
+
+    <main id="main">
+        <p class="byline">By Lauryn Little</p>
+
+        <!-- Z row 1: gallery on the left, text on the right -->
+        <section class="z-row" aria-labelledby="gallery-heading">
+            <div class="z-media">
+                <div class="slideshow">
+                    <figure class="slide active">
+                        <img src="images/cam.png" alt="A dome security camera on a street pole, with a blurry person in a hoodie walking in the background">
+                        <figcaption>Photo-Illustration: CNN/Shutterstock</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="images/intro.png" alt="Collage of a Black man's face cut into pieces, surrounded by binary code and rows of cropped eyes and noses being compared">
+                        <figcaption>Image: CNN, "People of color have a new enemy: techno-racism" (2021)</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <div class="stat-slide">
+                            <p class="stat-number">10 to 100x</p>
+                            <p>Some algorithms falsely matched Black and Asian faces 10 to 100 times more often than white faces in a 2019 NIST study.</p>
+                        </div>
+                        <figcaption>Source: Perkowitz (2021)</figcaption>
+                    </figure>
+                    <div class="slide-controls">
+                        <button class="slide-btn prev" aria-label="Previous slide">&#8249;</button>
+                        <span class="slide-counter" aria-live="polite">1 of 3</span>
+                        <button class="slide-btn next" aria-label="Next slide">&#8250;</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 id="gallery-heading">What's Going On</h2>
+                <p>Facial recognition technology (FRT) is used by an estimated one in four American police departments, but there are almost no rules for how it's used. Research shows it misidentifies people of color at much higher rates, and it has already led to wrongful arrests.</p>
+                <a href="problem.html" class="btn">Read The Problem</a>
+            </div>
+        </section>
+
+        <!-- Z row 2: flipped, text on the left, names on the right -->
+        <section class="z-row reverse" aria-labelledby="people-heading">
+            <div class="z-media">
+                <ul class="name-list" aria-label="People wrongfully arrested">
+                    <li>Robert Williams</li>
+                    <li>Nijeer Parks</li>
+                    <li>Michael Oliver</li>
+                </ul>
+            </div>
+            <div>
+                <h2 id="people-heading">Real People, Real Arrests</h2>
+                <p>All three of these men were arrested because a computer said their face matched a suspect. All three were innocent.</p>
+            </div>
+        </section>
+
+        <!-- Bottom right of the Z: the terminal area, so the final call to action goes here -->
+        <section class="z-row" aria-labelledby="argument-heading">
+            <div>
+                <h2 id="argument-heading">So What Should Happen?</h2>
+                <p>The paper looks at the democracy argument, the strongest counterargument, and why even the best evidence for FRT still points to regulation.</p>
+            </div>
+            <div class="z-end">
+                <a href="argument.html" class="btn">Read The Argument</a>
+                <p><a href="survey.html">Or share your opinion in the survey</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>ISTE-645 Foundations of Web Technologies I | Lauryn B. Little &copy; 2026</p>
+        <a href="../../index.html" class="home-button">Back to Portfolio</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
