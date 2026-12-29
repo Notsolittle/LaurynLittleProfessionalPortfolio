@@ -1,0 +1,727 @@
+
+
+/* Colors from my online resume site (dark theme) */
+/* Colors (same as my online resume site):
+    #0b1220 page background
+    #0f172a cards, header, footer
+    #1f2937 tags, boxes, borders
+    #e5e7eb main text
+    #94a3b8 lighter text
+    #60a5fa blue for buttons
+    #93c5fd links, #bfdbfe link hover
+   #22c55e green check, #ef4444 red x */
+
+/* My fonts, stored in the fonts folder */
+@font-face {
+    font-family: "Lora";
+    src: url(../fonts/lora-regular.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url(../fonts/lora-bold.ttf) format("truetype");
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url(../fonts/atkinson-regular.ttf) format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url(../fonts/atkinson-bold.ttf) format("truetype");
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url(../fonts/atkinson-italic.ttf) format("truetype");
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url(../fonts/atkinson-bold-italic.ttf) format("truetype");
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* ============ BASICS ============ */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #0b1220;
+    color: #e5e7eb;
+    font-family: "Atkinson Hyperlegible", Arial, sans-serif; /* easy to read body font */
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Lora", Georgia, serif; /* same font as The Little Chronicles */
+    line-height: 1.2;
+    margin: 0 0 16px;
+}
+
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-top: 24px;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #93c5fd;
+}
+
+a:hover {
+    color: #bfdbfe;
+}
+
+
+.contact-pill {
+    display: table; /* pill only as wide as its text */
+    margin: 16px auto 8px; /* centered under my photo */
+    padding: 8px 20px;
+    background: #1f2937;
+    border-radius: 30px; /* rounded pill shape */
+    color: #e5e7eb;
+    font-style: italic;
+    font-size: 16px;
+}
+
+/* Spaced out labels above headings, like the section heads in The Little Chronicles */
+.kicker {
+    font-family: "Lora", Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #60a5fa;
+    margin-bottom: 8px;
+}
+
+/* Hidden until you tab to it */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 16px;
+    top: 16px;
+    background: #0b1220;
+    padding: 8px;
+}
+
+/* ============ HEADER AND NAV ============ */
+.site-header {
+    position: sticky; /* menu stays at the top */
+    top: 0;
+    background: #0f172a;
+    border-bottom: 4px double #1f2937; /* double line like a newspaper masthead */
+}
+
+.site-nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-name {
+    font-family: "Lora", Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #e5e7eb;
+    text-decoration: none;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav li {
+    margin-left: 24px;
+}
+
+.site-nav ul a {
+    text-decoration: none;
+}
+
+.site-nav ul a:hover,
+.site-nav .current {
+    text-decoration: underline; /* shows which page you're on */
+}
+
+/* ============ PAGE LAYOUT ============ */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.section {
+    padding-top: 96px; /* big space between sections */
+}
+
+.prose {
+    max-width: 680px; /* keeps lines from getting too long */
+}
+
+/* ============ INTRO ============ */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 96px;
+}
+
+.hero-text {
+    flex: 1; /* text takes whatever space is left */
+    margin-right: 48px;
+}
+
+.lead {
+    font-size: 22px;
+    color: #94a3b8;
+}
+
+.hero-side {
+    width: 400px;
+    flex-shrink: 0; /* keeps my photo full size, the text under it just wraps */
+    text-align: center;
+}
+
+/* lines under my photo */
+.hero-honors,
+.hero-location {
+    display: table; /* pill only as wide as its text */
+    margin: 16px auto 8px; /* centered under my photo */
+    padding: 8px 20px;
+    background: #1f2937;
+    border-radius: 30px; /* rounded pill shape */
+    color: #e5e7eb;
+    font-style: italic;
+    font-size: 16px;
+}
+
+.hero-location {
+    margin-top: 0;
+    padding: 4px 16px;
+    font-size: 14px; /* smaller than the Dean's List pill */
+}
+
+.hero-photo {
+    width: 320px;
+    border-radius: 50%;
+    border: 4px double #60a5fa;
+}
+
+/* ============ BUTTONS ============ */
+.button-row a,
+.button-row button {
+    margin: 0 12px 12px 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 2px solid #60a5fa;
+    border-radius: 8px;
+    background: #60a5fa;
+    color: #0b1220; /* dark text on the blue so it's easier to read */
+    font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #bfdbfe;
+    border-color: #bfdbfe;
+    color: #0b1220;
+}
+
+.button-outline {
+    background: transparent;
+    color: #93c5fd;
+}
+
+.button.locked {
+    background: #1f2937;
+    border-color: #1f2937;
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* ============ PROJECT CARDS ============ */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 31%; /* three cards in a row */
+    margin: 0 2% 24px 0;
+    background: #0f172a;
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card-image {
+    height: 220px;
+    overflow: hidden; /* cuts off the bottom so both cards match */
+}
+
+.card-image img {
+    display: block;
+    width: 100%;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* ============ TAGS ============ */
+.tags {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.tags li {
+    display: inline-block;
+    margin: 0 6px 8px 0;
+    padding: 2px 10px;
+    font-size: 14px;
+    background: #1f2937;
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+}
+
+.job-title {
+    font-weight: bold;
+    color: #93c5fd;
+}
+.home-button a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0f172a;
+    color: #93c5fd;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+
+/* ============ RESUME ============ */
+.resume-grid {
+    display: flex;
+    justify-content: space-between;
+}
+
+.resume-col {
+    width: 48%;
+}
+
+.resume-grid h3:first-child {
+    margin-top: 0;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dd {
+    margin: 0 0 16px;
+}
+
+.skills dt {
+    color: #93c5fd;
+}
+
+/* ============ CONTACT ============ */
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    display: inline-block;
+    margin-right: 24px;
+    font-weight: bold;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+    margin-top: 96px;
+    padding: 24px 16px;
+    background: #0f172a;
+    border-top: 4px double #1f2937;
+    text-align: center;
+}
+
+.site-footer p {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+/* ============ PROJECT PAGES ============ */
+.back-link {
+    display: inline-block;
+    margin-top: 24px;
+    font-weight: bold;
+}
+
+.project-header {
+    padding-top: 24px;
+}
+
+.facts dt {
+    float: left;
+    width: 100px;
+}
+
+.facts dd {
+    margin-left: 100px;
+    margin-bottom: 8px;
+}
+
+.status {
+    border-left: 4px solid #60a5fa;
+    padding-left: 16px;
+}
+
+figure {
+    margin: 0 0 24px;
+}
+
+figure img {
+    max-height: 640px; /* tall full-page screenshots don't take over */
+    width: auto;
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 16px;
+    color: #94a3b8;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.gallery figure {
+    width: 48%;
+}
+
+.gallery img {
+    max-height: 420px; /* keeps tall screenshots from getting huge */
+    width: auto;
+}
+
+.gallery-steps figure {
+    width: 23%; /* four walkthrough steps in a row */
+}
+
+.project-pager {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 4px double #1f2937;
+}
+
+.project-pager a {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #334155;
+    border-radius: 40px; /* rounded pill shape */
+    font-weight: bold;
+    color: #93c5fd;
+}
+
+.project-pager a:hover {
+    background: #475569;
+    color: #bfdbfe;
+}
+
+/* ===================== Password checker demo ===================== */
+.checker {
+    max-width: 680px;
+    margin: 24px 0;
+    padding: 24px;
+    background: #0f172a;
+    border: 2px solid #60a5fa;
+    border-radius: 8px;
+}
+
+.checker h3 {
+    margin-top: 0;
+}
+
+.checker label {
+    font-weight: bold;
+}
+
+.text-input {
+    width: 100%;
+    padding: 10px;
+    font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+    font-size: 18px;
+    background: #0b1220;
+    color: #e5e7eb;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+}
+
+.field {
+    margin-bottom: 24px;
+}
+
+.password-wrap {
+    display: flex;
+}
+
+.password-wrap button {
+    margin-left: 8px;
+}
+
+.checker meter {
+    width: 100%;
+    height: 16px;
+}
+
+.strength-label {
+    font-weight: bold;
+}
+
+.requirements {
+    list-style: none;
+    padding: 0;
+}
+
+.requirements .ok {
+    color: #22c55e;
+}
+
+.requirements .nope {
+    color: #ef4444;
+}
+
+.generator {
+    margin-bottom: 24px;
+    padding: 16px;
+    background: #1f2937;
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+}
+
+.slider {
+    width: 100%;
+}
+
+.options label {
+    font-weight: normal;
+    margin-right: 16px;
+}
+
+.note.ok {
+    color: #22c55e;
+}
+
+.note.warn {
+    color: #ef4444;
+}
+
+/* ===================== Tablets and small laptops ===================== */
+@media (max-width: 1000px) {
+    h1 {
+        font-size: 42px;
+    }
+
+    .hero-text {
+        margin-right: 32px;
+    }
+
+    .hero-side {
+        width: 360px;
+    }
+
+    .hero-honors {
+        font-size: 14px; /* keeps the pill on one line */
+        padding: 6px 14px;
+    }
+
+    .card {
+        width: 48%; /* two cards in a row */
+    }
+
+    .gallery-steps figure {
+        width: 48%; /* walkthrough steps go two in a row */
+    }
+}
+
+/* ===================== Phones and small screens ===================== */
+@media (max-width: 700px) {
+    body {
+        font-size: 17px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .section,
+    .hero {
+        padding-top: 48px;
+    }
+
+    /* stack everything in one column */
+    .hero,
+    .resume-grid,
+    .project-pager {
+        flex-direction: column;
+    }
+
+    .card {
+        margin-right: 0;
+    }
+
+    .hero-text,
+    .card,
+    .resume-col,
+    .gallery figure,
+    .gallery-steps figure {
+        width: 100%;
+    }
+
+    .hero-text {
+        margin-right: 0;
+    }
+
+    .hero-honors,
+    .hero-location {
+        margin-left: 0; /* lines up with my photo on phones */
+    }
+
+    .hero-honors {
+        padding: 6px 14px;
+        font-size: 14px; /* so it fits on one line */
+    }
+
+    .hero-side {
+        width: 100%;
+        order: -1; /* photo goes above the text */
+        text-align: left;
+        margin-bottom: 24px;
+    }
+
+    .hero-photo {
+        width: 260px;
+    }
+
+
+    .site-nav li {
+        margin: 8px 24px 0 0;
+    }
+
+    .project-pager a {
+    margin-bottom: 12px;
+    text-align: center;
+    }
+
+}
+
+/* ===================== Printing ===================== */
+/* Makes the printed page look like the site instead of plain black and white */
+@page {
+    margin: 0; /* no white border around the dark background */
+}
+
+@media print {
+    * {
+        -webkit-print-color-adjust: exact; /* keep background colors (Chrome, Safari) */
+        print-color-adjust: exact;         /* keep background colors (Firefox) */
+    }
+
+    html,
+    body {
+        background: #0b1220;
+    }
+
+    .site-header {
+        position: static; /* menu only prints once at the top */
+    }
+
+    .skip-link {
+        display: none;
+    }
+
+    /* don't cut these in half between pages */
+    figure,
+    .checker,
+    .card-image {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .kicker,
+    h2,
+    h3 {
+        break-after: avoid;
+        page-break-after: avoid; /* keeps a heading with the text under it */
+    }
+}
